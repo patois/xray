@@ -185,7 +185,7 @@ def load_cfg(reload=False):
     PATTERN_LIST = []
 
     config = configparser.RawConfigParser()
-    config.readfp(open(cfg_file))
+    config.read_file(open(cfg_file))
 
     # read all sections
     for section in config.sections():
